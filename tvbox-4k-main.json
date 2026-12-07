@@ -1,5 +1,5 @@
 {
-  "_note": "TVbox源自制工作流 · 完整版 · 20261208_062044 构建，记得定期清缓存",
+  "_note": "TVbox源自制工作流 · 完整版 · 20261208_063026 构建，记得定期清缓存",
   "sites": [
     {
       "key": "hhzy",
@@ -410,6 +410,12 @@
     "iqiyi.hbuioo.com",
     "vip.ffzyad.com"
   ],
+  "danmaku": {
+    "enable": 1,
+    "source": "dandanplay",
+    "api": "https://api.dandanplay.net",
+    "note": "弹幕主要靠播放器 App 播放界面开启；此块仅供读取该字段的壳使用"
+  },
   "wallpaper": "",
-  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_062044 构建，记得定期清缓存"
+  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_063026 构建，记得定期清缓存"
 }
