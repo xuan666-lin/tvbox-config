@@ -1,5 +1,5 @@
 {
-  "_note": "TVbox源自制工作流 · 精简版 · 20261208_064008 构建，只含实测稳定源 + 1080直播",
+  "_note": "TVbox源自制工作流 · 精简版 · 20261208_064618 构建，只含实测稳定源 + 1080直播",
   "sites": [
     {
       "key": "hhzy",
@@ -280,7 +280,42 @@
   "ads": [
     "wan.51img1.com",
     "iqiyi.hbuioo.com",
-    "vip.ffzyad.com"
+    "vip.ffzyad.com",
+    "static-mozai.4gtv.tv",
+    "s3t3d2y8.afcdn.net",
+    "img.bfzypic.com",
+    "ad.ffzyad.com",
+    "vip.ffzyad.com",
+    "cdn.kaicheyou.com",
+    "ad.youku.com",
+    "ad.mgtv.com",
+    "ufile.cibn.cc",
+    "ad.qiyi.com",
+    "pic.afpchk.com"
+  ],
+  "rules": [
+    {
+      "name": "proxy",
+      "hosts": [
+        "raw.githubusercontent.com",
+        "googlevideo.com",
+        "haiwaikan.com"
+      ]
+    },
+    {
+      "name": "广告清理",
+      "hosts": [
+        "ffzyad",
+        "bfzypic",
+        "afpchk",
+        "51img1"
+      ],
+      "regex": [
+        "ad",
+        "gg",
+        "guanggao"
+      ]
+    }
   ],
   "danmaku": {
     "enable": 1,
@@ -289,5 +324,5 @@
     "note": "弹幕主要靠播放器 App 播放界面开启；此块仅供读取该字段的壳使用"
   },
   "wallpaper": "",
-  "warningText": "TVbox源自制工作流 · 精简版 · 20261208_064008 构建，只含实测稳定源 + 1080直播"
+  "warningText": "TVbox源自制工作流 · 精简版 · 20261208_064618 构建，只含实测稳定源 + 1080直播"
 }
