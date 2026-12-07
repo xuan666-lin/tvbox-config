@@ -1,5 +1,5 @@
 {
-  "_note": "TVbox源自制工作流 · 完整版 · 20261208_063026 构建，记得定期清缓存",
+  "_note": "TVbox源自制工作流 · 完整版 · 20261208_063534 构建，记得定期清缓存",
   "sites": [
     {
       "key": "hhzy",
@@ -129,18 +129,25 @@
   ],
   "lives": [
     {
-      "name": "整挺好直播",
+      "name": "1080P央视卫视地方台(自建去重)",
       "type": 0,
       "playerType": 1,
-      "url": "https://s2.pub/ZTHAIPTV21",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xuan666-lin/tvbox-config/main/iptv-1080.m3u",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "时光机直播",
+      "name": "重庆广电(央视4K+卫视高清)",
       "type": 0,
       "playerType": 1,
-      "url": "https://www.bestpvp.site/tm/stable/live_stable.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E9%87%8D%E5%BA%86%E5%B9%BF%E7%94%B5cqccn.m3u",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+    },
+    {
+      "name": "每日更新(央视卫视地方台)",
+      "type": 0,
+      "playerType": 1,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/2010dainifei/IPTV/master/IPTV_M3U.m3u",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
     }
   ],
@@ -417,5 +424,5 @@
     "note": "弹幕主要靠播放器 App 播放界面开启；此块仅供读取该字段的壳使用"
   },
   "wallpaper": "",
-  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_063026 构建，记得定期清缓存"
+  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_063534 构建，记得定期清缓存"
 }
