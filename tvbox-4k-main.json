@@ -1,5 +1,5 @@
 {
-  "_note": "TVbox源自制工作流 · 完整版 · 20261208_063534 构建，记得定期清缓存",
+  "_note": "TVbox源自制工作流 · 完整版 · 20261208_064008 构建，记得定期清缓存",
   "sites": [
     {
       "key": "hhzy",
@@ -301,7 +301,17 @@
         {
           "category": 4,
           "name": "max-buffer-size",
-          "value": "5242880"
+          "value": "1048576"
+        },
+        {
+          "category": 1,
+          "name": "probesize",
+          "value": "5000000"
+        },
+        {
+          "category": 1,
+          "name": "analyzeduration",
+          "value": "3000000"
         },
         {
           "category": 4,
@@ -332,6 +342,11 @@
           "category": 1,
           "name": "dns_cache_timeout",
           "value": "600000000"
+        },
+        {
+          "category": 1,
+          "name": "tcp_nodelay",
+          "value": "1"
         }
       ]
     },
@@ -371,7 +386,17 @@
         {
           "category": 4,
           "name": "max-buffer-size",
-          "value": "5242880"
+          "value": "1048576"
+        },
+        {
+          "category": 1,
+          "name": "probesize",
+          "value": "5000000"
+        },
+        {
+          "category": 1,
+          "name": "analyzeduration",
+          "value": "3000000"
         },
         {
           "category": 4,
@@ -382,33 +407,37 @@
           "category": 4,
           "name": "mediacodec-hevc",
           "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "tcp_nodelay",
+          "value": "1"
         }
       ]
     }
   ],
   "doh": [
     {
-      "name": "Google",
-      "url": "https://dns.google/dns-query",
+      "name": "阿里",
+      "url": "https://dns.alidns.com/dns-query",
       "ips": [
-        "8.8.4.4",
-        "8.8.8.8"
+        "223.5.5.5",
+        "223.6.6.6"
       ]
     },
     {
-      "name": "Cloudflare",
-      "url": "https://cloudflare-dns.com/dns-query",
+      "name": "腾讯",
+      "url": "https://doh.pub/dns-query",
       "ips": [
-        "1.1.1.1",
-        "1.0.0.1"
+        "119.29.29.29",
+        "182.254.116.116"
       ]
     },
     {
-      "name": "AdGuard",
-      "url": "https://dns.adguard.com/dns-query",
+      "name": "百度",
+      "url": "https://doh.baidu.com/dns-query",
       "ips": [
-        "94.140.14.140",
-        "94.140.14.141"
+        "180.76.76.76"
       ]
     }
   ],
@@ -424,5 +453,5 @@
     "note": "弹幕主要靠播放器 App 播放界面开启；此块仅供读取该字段的壳使用"
   },
   "wallpaper": "",
-  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_063534 构建，记得定期清缓存"
+  "warningText": "TVbox源自制工作流 · 完整版 · 20261208_064008 构建，记得定期清缓存"
 }

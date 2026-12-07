@@ -1,5 +1,5 @@
 {
-  "_note": "TVbox源自制工作流 · 精简版 · 20261208_063534 构建，只含实测稳定源 + 1080直播",
+  "_note": "TVbox源自制工作流 · 精简版 · 20261208_064008 构建，只含实测稳定源 + 1080直播",
   "sites": [
     {
       "key": "hhzy",
@@ -17,37 +17,6 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "filterable": 0
-    },
-    {
-      "key": "cs1369",
-      "name": "🎬九六直连",
-      "type": 3,
-      "api": "csp_Cs1369",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_Mp4Mov",
-      "name": "🧲Mp4-4K",
-      "type": 3,
-      "api": "csp_Mp4Mov",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar"
-    },
-    {
-      "key": "csp_SeedHub",
-      "name": "🧲SeedHub-4K",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar"
     },
     {
       "key": "ykkan",
@@ -233,7 +202,17 @@
         {
           "category": 4,
           "name": "max-buffer-size",
-          "value": "5242880"
+          "value": "1048576"
+        },
+        {
+          "category": 1,
+          "name": "probesize",
+          "value": "5000000"
+        },
+        {
+          "category": 1,
+          "name": "analyzeduration",
+          "value": "3000000"
         },
         {
           "category": 4,
@@ -264,33 +243,37 @@
           "category": 1,
           "name": "dns_cache_timeout",
           "value": "600000000"
+        },
+        {
+          "category": 1,
+          "name": "tcp_nodelay",
+          "value": "1"
         }
       ]
     }
   ],
   "doh": [
     {
-      "name": "Google",
-      "url": "https://dns.google/dns-query",
+      "name": "阿里",
+      "url": "https://dns.alidns.com/dns-query",
       "ips": [
-        "8.8.4.4",
-        "8.8.8.8"
+        "223.5.5.5",
+        "223.6.6.6"
       ]
     },
     {
-      "name": "Cloudflare",
-      "url": "https://cloudflare-dns.com/dns-query",
+      "name": "腾讯",
+      "url": "https://doh.pub/dns-query",
       "ips": [
-        "1.1.1.1",
-        "1.0.0.1"
+        "119.29.29.29",
+        "182.254.116.116"
       ]
     },
     {
-      "name": "AdGuard",
-      "url": "https://dns.adguard.com/dns-query",
+      "name": "百度",
+      "url": "https://doh.baidu.com/dns-query",
       "ips": [
-        "94.140.14.140",
-        "94.140.14.141"
+        "180.76.76.76"
       ]
     }
   ],
@@ -306,5 +289,5 @@
     "note": "弹幕主要靠播放器 App 播放界面开启；此块仅供读取该字段的壳使用"
   },
   "wallpaper": "",
-  "warningText": "TVbox源自制工作流 · 精简版 · 20261208_063534 构建，只含实测稳定源 + 1080直播"
+  "warningText": "TVbox源自制工作流 · 精简版 · 20261208_064008 构建，只含实测稳定源 + 1080直播"
 }
