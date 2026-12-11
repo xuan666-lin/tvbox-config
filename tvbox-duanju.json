@@ -1,5 +1,15 @@
 {
-  "_note": "短剧聚合·长辈版：首页搜索框一次搜20个站；进分类按题材/年份/地区筛选；首页推荐入口直达精选/热播/古装/都市/甜宠。多源冗余，个别源失效自动跳过。",
+  "_note": "短剧聚合·长辈版：首页只显示短剧专栏（古装仙侠起，已剔除擦边短剧/电影/电视剧/综艺/动漫）；搜索框一次搜20个站；进分类按题材/年份/地区筛选；推荐入口直达各短剧题材。多源冗余，个别源失效自动跳过。",
+  "categories": [
+    "古装仙侠",
+    "现代都市",
+    "穿越年代",
+    "言情总裁",
+    "重生民国",
+    "反转爽剧",
+    "脑洞悬疑",
+    "AI漫剧"
+  ],
   "sites": [
     {"key": "duanju_gszy", "name": "短剧-光速(全集多)", "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
     {"key": "duanju_hhzy", "name": "短剧-豪华资源", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
@@ -23,11 +33,14 @@
     {"key": "duanju_kuaiche", "name": "短剧-快车资源", "type": 1, "api": "https://caiji.kuaichezy.org/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1}
   ],
   "recommend": [
-    {"title": "短剧精选(全部站点)", "detail": "进入分类页按题材/年份/地区筛选", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=1"},
-    {"title": "热播短剧", "detail": "按最新更新时间排序", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E7%83%AD%E6%92%AD"},
-    {"title": "古装短剧", "detail": "古装/穿越/仙侠题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%8F%A4%E8%A3%85"},
-    {"title": "都市短剧", "detail": "都市/情感/逆袭题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E9%83%BD%E5%B8%82"},
-    {"title": "甜宠短剧", "detail": "甜宠/爱情题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E7%94%9C%E5%AE%A0"}
+    {"title": "古装仙侠短剧", "detail": "古装/穿越/仙侠题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=44"},
+    {"title": "现代都市短剧", "detail": "都市/情感/逆袭题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=45"},
+    {"title": "穿越年代短剧", "detail": "穿越/年代题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=46"},
+    {"title": "言情总裁短剧", "detail": "甜宠/言情/总裁题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=47"},
+    {"title": "重生民国短剧", "detail": "重生/民国题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=48"},
+    {"title": "反转爽剧", "detail": "反转/逆袭爽剧", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=49"},
+    {"title": "脑洞悬疑短剧", "detail": "悬疑/脑洞题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=50"},
+    {"title": "AI漫剧", "detail": "AI 制作漫剧", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=52"}
   ],
   "parses": [
     {"name": "Json聚合", "type": 3, "url": "Demo"},
@@ -38,34 +51,39 @@
   ],
   "flags": ["youku", "优酷", "qq", "腾讯", "iqiyi", "qiyi", "奇艺", "爱奇艺", "mgtv", "芒果", "bilibili", "哔哩", "sohu", "搜狐", "letv", "乐视", "xigua", "抖音", "hongguo", "红果"],
   "ijk": [
-    {"group": "硬解码(推荐)", "options": [
-      {"category": 4, "name": "opensles", "value": "0"},
-      {"category": 4, "name": "overlay-format", "value": "842225234"},
-      {"category": 4, "name": "framedrop", "value": "1"},
-      {"category": 4, "name": "soundtouch", "value": "1"},
-      {"category": 4, "name": "start-on-prepared", "value": "1"},
-      {"category": 1, "name": "http-detect-range-support", "value": "0"},
-      {"category": 1, "name": "fflags", "value": "fastseek"},
-      {"category": 2, "name": "skip_loop_filter", "value": "48"},
-      {"category": 4, "name": "reconnect", "value": "1"},
-      {"category": 4, "name": "max-buffer-size", "value": "1048576"},
-      {"category": 1, "name": "probesize", "value": "5000000"},
-      {"category": 1, "name": "analyzeduration", "value": "3000000"},
-      {"category": 4, "name": "enable-accurate-seek", "value": "0"},
-      {"category": 4, "name": "mediacodec", "value": "1"},
-      {"category": 4, "name": "mediacodec-auto-rotate", "value": "1"},
-      {"category": 4, "name": "mediacodec-handle-resolution-change", "value": "1"},
-      {"category": 4, "name": "mediacodec-hevc", "value": "1"},
-      {"category": 1, "name": "dns_cache_timeout", "value": "600000000"},
-      {"category": 1, "name": "tcp_nodelay", "value": "1"}
-    ]}
+    {
+      "group": "硬解码(推荐)",
+      "options": [
+        {"category": 4, "name": "opensles", "value": "0"},
+        {"category": 4, "name": "overlay-format", "value": "842225234"},
+        {"category": 4, "name": "framedrop", "value": "1"},
+        {"category": 4, "name": "soundtouch", "value": "1"},
+        {"category": 4, "name": "start-on-prepared", "value": "1"},
+        {"category": 1, "name": "http-detect-range-support", "value": "0"},
+        {"category": 1, "name": "fflags", "value": "fastseek"},
+        {"category": 2, "name": "skip_loop_filter", "value": "48"},
+        {"category": 4, "name": "reconnect", "value": "1"},
+        {"category": 4, "name": "max-buffer-size", "value": "1048576"},
+        {"category": 1, "name": "probesize", "value": "5000000"},
+        {"category": 1, "name": "analyzeduration", "value": "3000000"},
+        {"category": 4, "name": "enable-accurate-seek", "value": "0"},
+        {"category": 4, "name": "mediacodec", "value": "1"},
+        {"category": 4, "name": "mediacodec-auto-rotate", "value": "1"},
+        {"category": 4, "name": "mediacodec-handle-resolution-change", "value": "1"},
+        {"category": 4, "name": "mediacodec-hevc", "value": "1"},
+        {"category": 1, "name": "dns_cache_timeout", "value": "600000000"},
+        {"category": 1, "name": "tcp_nodelay", "value": "1"}
+      ]
+    }
   ],
   "doh": [
     {"name": "阿里", "url": "https://dns.alidns.com/dns-query", "ips": ["223.5.5.5", "223.6.6.6"]},
     {"name": "腾讯", "url": "https://doh.pub/dns-query", "ips": ["119.29.29.29", "182.254.116.116"]},
     {"name": "百度", "url": "https://doh.baidu.com/dns-query", "ips": ["180.76.76.76"]}
   ],
-  "ads": ["wan.51img1.com", "iqiyi.hbuioo.com", "vip.ffzyad.com", "static-mozai.4gtv.tv", "s3t3d2y8.afcdn.net", "img.bfzypic.com", "ad.ffzyad.com", "cdn.kaicheyou.com", "ad.youku.com", "ad.mgtv.com", "ufile.cibn.cc", "ad.qiyi.com", "pic.afpchk.com"],
+  "ads": [
+    "wan.51img1.com", "iqiyi.hbuioo.com", "vip.ffzyad.com", "static-mozai.4gtv.tv", "s3t3d2y8.afcdn.net", "img.bfzypic.com", "ad.ffzyad.com", "cdn.kaicheyou.com", "ad.youku.com", "ad.mgtv.com", "ufile.cibn.cc", "ad.qiyi.com", "pic.afpchk.com"
+  ],
   "wallpaper": "",
-  "warningText": "短剧聚合（长辈版）：搜剧名即可，多站一起搜；分类页可筛选"
+  "warningText": "短剧聚合（长辈版）：首页只有短剧，搜剧名即可；分类按题材筛选"
 }
