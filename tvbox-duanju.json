@@ -1,0 +1,71 @@
+{
+  "_note": "短剧聚合·长辈版：首页搜索框一次搜20个站；进分类按题材/年份/地区筛选；首页推荐入口直达精选/热播/古装/都市/甜宠。多源冗余，个别源失效自动跳过。",
+  "sites": [
+    {"key": "duanju_gszy", "name": "短剧-光速(全集多)", "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_hhzy", "name": "短剧-豪华资源", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_hnzy", "name": "短剧-红牛资源", "type": 1, "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_lzzy", "name": "短剧-量子资源", "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_snzy", "name": "短剧-索尼资源", "type": 1, "api": "https://suoniapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_ikun", "name": "短剧-爱坤资源", "type": 1, "api": "https://ikunzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_ffzy", "name": "短剧-非凡资源", "type": 1, "api": "https://cj.ffzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_bfzy", "name": "短剧-暴风资源", "type": 1, "api": "https://bfzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_wolong", "name": "短剧-卧龙资源", "type": 1, "api": "https://collect.wolongzyw.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_tyys", "name": "短剧-天涯资源", "type": 1, "api": "https://tyyszy.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_maotai", "name": "短剧-茅台资源", "type": 1, "api": "https://caiji.maotaizy.cc/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_zy1080", "name": "短剧-优质资源", "type": 1, "api": "https://api.1080zyku.com/inc/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_xsdys", "name": "短剧-新闪电", "type": 1, "api": "https://xsdys.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_chulian", "name": "短剧-初恋资源", "type": 1, "api": "https://video.adminqt.cn/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_jszy", "name": "短剧-极速资源", "type": 1, "api": "https://jszyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_wujin", "name": "短剧-无尽资源", "type": 1, "api": "https://api.wujinapi.me/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_tiankong", "name": "短剧-天空资源", "type": 1, "api": "https://api.tiankongapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_mdzy", "name": "短剧-魔都资源", "type": 1, "api": "https://www.mdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_jyzy", "name": "短剧-金鹰资源", "type": 1, "api": "https://jyzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"key": "duanju_kuaiche", "name": "短剧-快车资源", "type": 1, "api": "https://caiji.kuaichezy.org/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1}
+  ],
+  "recommend": [
+    {"title": "短剧精选(全部站点)", "detail": "进入分类页按题材/年份/地区筛选", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&t=1"},
+    {"title": "热播短剧", "detail": "按最新更新时间排序", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E7%83%AD%E6%92%AD"},
+    {"title": "古装短剧", "detail": "古装/穿越/仙侠题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%8F%A4%E8%A3%85"},
+    {"title": "都市短剧", "detail": "都市/情感/逆袭题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E9%83%BD%E5%B8%82"},
+    {"title": "甜宠短剧", "detail": "甜宠/爱情题材", "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=videolist&wd=%E7%94%9C%E5%AE%A0"}
+  ],
+  "parses": [
+    {"name": "Json聚合", "type": 3, "url": "Demo"},
+    {"name": "Web聚合", "type": 3, "url": "Web"},
+    {"name": "pangu解析", "type": 0, "url": "https://www.pangujiexi.com/pangu/?url="},
+    {"name": "虾米解析", "type": 0, "url": "https://jx.xmflv.com/?url=", "ext": {"flag": ["qq", "腾讯", "qiyi", "爱奇艺", "youku", "优酷", "mgtv", "芒果"]}},
+    {"name": "m3u8解析", "type": 0, "url": "https://jx.m3u8.tv/jiexi/?url=", "ext": {"flag": ["qq", "腾讯", "qiyi", "iqiyi", "爱奇艺", "youku", "优酷"]}}
+  ],
+  "flags": ["youku", "优酷", "qq", "腾讯", "iqiyi", "qiyi", "奇艺", "爱奇艺", "mgtv", "芒果", "bilibili", "哔哩", "sohu", "搜狐", "letv", "乐视", "xigua", "抖音", "hongguo", "红果"],
+  "ijk": [
+    {"group": "硬解码(推荐)", "options": [
+      {"category": 4, "name": "opensles", "value": "0"},
+      {"category": 4, "name": "overlay-format", "value": "842225234"},
+      {"category": 4, "name": "framedrop", "value": "1"},
+      {"category": 4, "name": "soundtouch", "value": "1"},
+      {"category": 4, "name": "start-on-prepared", "value": "1"},
+      {"category": 1, "name": "http-detect-range-support", "value": "0"},
+      {"category": 1, "name": "fflags", "value": "fastseek"},
+      {"category": 2, "name": "skip_loop_filter", "value": "48"},
+      {"category": 4, "name": "reconnect", "value": "1"},
+      {"category": 4, "name": "max-buffer-size", "value": "1048576"},
+      {"category": 1, "name": "probesize", "value": "5000000"},
+      {"category": 1, "name": "analyzeduration", "value": "3000000"},
+      {"category": 4, "name": "enable-accurate-seek", "value": "0"},
+      {"category": 4, "name": "mediacodec", "value": "1"},
+      {"category": 4, "name": "mediacodec-auto-rotate", "value": "1"},
+      {"category": 4, "name": "mediacodec-handle-resolution-change", "value": "1"},
+      {"category": 4, "name": "mediacodec-hevc", "value": "1"},
+      {"category": 1, "name": "dns_cache_timeout", "value": "600000000"},
+      {"category": 1, "name": "tcp_nodelay", "value": "1"}
+    ]}
+  ],
+  "doh": [
+    {"name": "阿里", "url": "https://dns.alidns.com/dns-query", "ips": ["223.5.5.5", "223.6.6.6"]},
+    {"name": "腾讯", "url": "https://doh.pub/dns-query", "ips": ["119.29.29.29", "182.254.116.116"]},
+    {"name": "百度", "url": "https://doh.baidu.com/dns-query", "ips": ["180.76.76.76"]}
+  ],
+  "ads": ["wan.51img1.com", "iqiyi.hbuioo.com", "vip.ffzyad.com", "static-mozai.4gtv.tv", "s3t3d2y8.afcdn.net", "img.bfzypic.com", "ad.ffzyad.com", "cdn.kaicheyou.com", "ad.youku.com", "ad.mgtv.com", "ufile.cibn.cc", "ad.qiyi.com", "pic.afpchk.com"],
+  "wallpaper": "",
+  "warningText": "短剧聚合（长辈版）：搜剧名即可，多站一起搜；分类页可筛选"
+}
