@@ -1,5 +1,5 @@
 {
-  "_note": "影视聚合·长辈版v2 2026-12-12：首页栏目/筛选/聚合搜索/播放全部走 csp_DuanjuAgg；同一 jar 服务短剧与影视；jar md5=22b0cbc43cc6261afebd492e344971f5",
+  "_note": "影视聚合·长辈版v2 2026-12-12：首页栏目/筛选/聚合搜索/播放全部走 csp_DuanjuAgg；同一 jar 服务短剧与影视；jar md5=b557e311692b1ab1d9de78c90c3b6466",
   "categories": [
     "电影·精选",
     "电视剧·精选",
@@ -20,11 +20,12 @@
       "ext": "mode=movie",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "changeable": 0
     }
   ],
   "recommend": [],
-  "spider": "duanju_agg.jar;md5;22b0cbc43cc6261afebd492e344971f5",
+  "spider": "duanju_agg.jar;md5;b557e311692b1ab1d9de78c90c3b6466",
   "parses": [
     {
       "name": "Json聚合",
